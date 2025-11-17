@@ -1,0 +1,23 @@
+Enter room name: Master Room
+Enter room length: 8.3
+Enter room width: 10.5
+Enter room cost per square foot: 6.97
+
+Room name: Master Room
+Length: 8.3
+Width: 10.5
+Area: 87.15
+Cost: 6.97
+Total Cost: $607.44
+
+Enter room name: Living Room
+Enter room length: 12.4
+Enter room width: 15.6
+Enter cost per square foot: 9.76
+
+Room name: Living Room
+Length: 12.4
+Width: 15.6
+Area: 193.44
+Cost: 9.76
+Total Cost: $1,887.97
